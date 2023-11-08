@@ -1,6 +1,6 @@
 Welcome to the PYVISA_SIGLENT wiki!
 this is the home page were the developed code is explained.
-here an overview the wiki 
+here an overview the wiki. enjoy!
 
 1. [TABVIEW](https://github.com/basktanios/PYVISA_SIGLENT/wiki/TABVIEW)
 2. [CONNECTING FUNCTION GENERATOR](https://github.com/basktanios/PYVISA_SIGLENT/wiki/CONNECTION-FUNCTION-GENERATOR)
