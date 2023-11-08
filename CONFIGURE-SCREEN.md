@@ -1,0 +1,1 @@
+this will explain how to configure the screen
