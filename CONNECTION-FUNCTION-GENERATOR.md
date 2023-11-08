@@ -29,5 +29,6 @@ this file can also be found on the [github](https://github.com/basktanios/PYVISA
    #test IDN 
    print(device.query("*IDN?"))
 ```
+after this you can use device.write(___) to send a command to the device
 
 
