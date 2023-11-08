@@ -9,7 +9,7 @@ here an overview the wiki
 5. [SETTING VALUES TO SCOPE](https://github.com/basktanios/PYVISA_SIGLENT/wiki/SETTING-VALUES-TO-SCOPE)
 6. [AUTOMATED-MODE](https://github.com/basktanios/PYVISA_SIGLENT/wiki/AUTOMATED-MODE)
 
-note 1:
+## note 1:
 6. AUTOMATED-MODE is still in development 
-note 2:
+## note 2:
 this wiki will get bigger when i finished the scope code for the tektonix scope
