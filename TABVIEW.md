@@ -30,7 +30,7 @@ Some handy function you can use to locate the tab is, (this was barely named in 
 # create tabview
         name = self.tabview.get()
 ```
-This will get the tab name its currently on in string format.
+This will get the tab name where it currently on. (in string format)
 
 
 
