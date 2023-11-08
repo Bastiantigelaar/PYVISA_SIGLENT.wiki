@@ -7,4 +7,9 @@ here an overview the wiki
 3. [SWEEP MODE SWITCH](https://github.com/basktanios/PYVISA_SIGLENT/wiki/SWEEP-MODE-SWITCH)
 4. [GETTING ENTERED VALUES](https://github.com/basktanios/PYVISA_SIGLENT/wiki/GETTING-ENTERED-VALUES)
 5. [SETTING VALUES TO SCOPE](https://github.com/basktanios/PYVISA_SIGLENT/wiki/SETTING-VALUES-TO-SCOPE)
-6. [AUTOMATED MODE](https://github.com/basktanios/PYVISA_SIGLENT/wiki/AUTOMATED-MODE)
+6. [AUTOMATED-MODE](https://github.com/basktanios/PYVISA_SIGLENT/wiki/AUTOMATED-MODE)
+
+note 1:
+6. AUTOMATED-MODE is still in development 
+note 2:
+this wiki will get bigger when i finished the scope code for the tektonix scope
