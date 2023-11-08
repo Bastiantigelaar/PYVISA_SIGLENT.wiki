@@ -4,7 +4,6 @@ The tabview is based on the [customer tkinter wiki](https://github.com/TomSchima
 first all the tabs are added that are needed: 
 ```ruby
 # create tabview
-
         self.tabview = customtkinter.CTkTabview(self, width=860) 
         self.tabview.grid(row=0, column=0, padx=(20, 0), pady=(40, 0), sticky="nsew")
         self.tabview.add("SINUS")
@@ -29,7 +28,6 @@ and that is it. You created your own tabview.
 Some handy function you can use to locate the tab is, (this was barely named in the customer wiki unfortunately):
 ```ruby
 # create tabview
-
         name = self.tabview.get()
 ```
 This will get the tab name its currently on in string format.
