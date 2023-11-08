@@ -14,4 +14,4 @@ here an overview the wiki
 ## note 1:
 6. AUTOMATED-MODE is still in development 
 ## note 2:
-this wiki will get bigger when i finished the scope code for the tektonix scope
+this wiki will get bigger when i finish the scope code for the tektonix scope
