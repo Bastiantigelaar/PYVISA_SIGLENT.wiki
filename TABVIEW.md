@@ -26,7 +26,7 @@ After the tabs are added the grid needs to be set like preferred, for example i 
 ```
 and that is it. You created your own tabview. 
 
-Some handy function u use to locate the tab is:
+Some handy function you can use to locate the tab is:
 ```ruby
 # create tabview
 
