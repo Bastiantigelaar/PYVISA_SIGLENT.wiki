@@ -25,7 +25,7 @@ this file can also be found on the [github](https://github.com/basktanios/PYVISA
    import pyvisa
    rm = pyvisa.ResourceManager()
 
-   device = rm.open_resource('YOUR DEVICE INIST..') #functie generator thuis 
+   device = rm.open_resource('YOUR DEVICE INIST..') #function generator
    #test IDN 
    print(device.query("*IDN?"))
 ```
