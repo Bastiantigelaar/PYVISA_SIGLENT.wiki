@@ -2,9 +2,9 @@
 This wiki page will cover up the code that is needed to send the data to the function generator.
 ## note 
 - the delays is necessary, especially if you want to set the blok waveform. 
-- the delays are used with python time 
-- the delay can be better optimised  
-- Try and except is used for debug and can be deleted later on 
+- the delays are used with python time library
+- the delay can be better optimised
+- Try and except is used for debug and can be deleted later on in this project
 
 ## set_value_sinus
 The attributes that are set are:
