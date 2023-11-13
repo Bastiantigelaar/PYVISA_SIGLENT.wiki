@@ -1,7 +1,7 @@
 # TABVIEW
 The tabview is based on the [customer tkinter wiki](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTabview)
 
-first all the tabs are added that are needed: 
+First all the tabs are added that are needed: 
 ```ruby
 # create tabview
         self.tabview = customtkinter.CTkTabview(self, width=860) 
@@ -23,9 +23,10 @@ After the tabs are added the grid needs to be set like preferred, for example i 
         self.tabview.tab("NOISE").grid_columnconfigure(0, weight=1) 
         self.tabview.tab("AUTOMATED MODE").grid_columnconfigure(0, weight=1)
 ```
-and that is it. You created your own tabview. 
+And that is it. You created your own tabview. 
 
-A handy function you can use to locate the tab is, this was barely named in the customer wiki unfortunately :(
+A handy function you can use to locate the tab is:
+This was barely named in the customer wiki unfortunately :(
 ```ruby
 # create tabview
         name = self.tabview.get()
