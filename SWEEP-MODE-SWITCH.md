@@ -1,21 +1,21 @@
 # SWEEP MODE SWITCH
 This was by far the hardest part. (spend a lot of time on this one :O )
 
-# making the toggle switch
+# Making the toggle switch
 If you have read the configure screen page of this wiki you saw the toggle switch in the sinus, blok and ramp configure function:
 
 ```ruby
-# places a switch in the left-top corner
+# Places a switch in the left-top corner
         self.naam = customtkinter.StringVar(value="off")
         self.switch_var3 = customtkinter.StringVar(value="off")
         self.switch3 = customtkinter.CTkSwitch(self.tabview.tab("RAMP"), text="sweep mode", command=self.sweep_on,
                                  variable=self.switch_var3, onvalue="on", offvalue="off")
         self.switch3.place(relx = 0, rely = 0)
 ```
-this will create for a switch var 1,2,3 (i will not display the code three times)
+This will create for a switch var 1,2,3 (i will not display the code three times)
 
-# sweep_on
-after the sweep is set on, the function sweep_on will run. 
+# Sweep_on
+After the sweep is set on, the function sweep_on will run. 
 ```ruby 
 def sweep_on(self):
         print("switch1 was toggled: ", self.switch_var1.get())
@@ -45,9 +45,9 @@ def sweep_on(self):
                     print("invalid cases /// unknown")
         
 ```
-this function will have a "switch case" for each tab, when its on a tab it will run that sweep function. 
+This function will have a "switch case" for each tab, when its on a tab it will run that sweep function. 
 
-each sweep function is the same, only the switch variable varies like 1,2,3, therefor i only display one function of the configure screen of the sweep.
+Each sweep function is the same, only the switch variable varies like 1,2,3, therefor i only display one function of the configure screen of the sweep.
 ```ruby 
 
 def configure_sweep_sinus(self):
@@ -93,7 +93,7 @@ def configure_sweep_sinus(self):
                self.checkbutton2.place_forget()
 ```
 
-if the switch is pressed the if loop will activate otherwise all the labels,entries and buttons will be hidden from the user. 
+If the switch is pressed the if loop will activate otherwise all the labels,entries and buttons will be hidden from the user. 
 
 
 
