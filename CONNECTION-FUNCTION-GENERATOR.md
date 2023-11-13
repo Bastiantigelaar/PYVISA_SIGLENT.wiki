@@ -1,24 +1,24 @@
 # CONNECTION FUNCTION GENERATOR
 This page explains how to connect to your device with pyvisa. 
 
-make sure python and pip runs on your system, then install pyvisa in the cmd:
-## first install
-first install:
+Make sure python and pip runs on your system, then install pyvisa in the cmd:
+## First install
+First install:
 ```bash
 pip install pyvisa
 ```
-## first step
-first you need the device name, this file can also be found on the [github](https://github.com/basktanios/PYVISA_SIGLENT/blob/main/search_devices.py)
+## First step
+First you need the device name, this file can also be found on the [github](https://github.com/basktanios/PYVISA_SIGLENT/blob/main/search_devices.py)
 ```ruby
-#this script will look for devices that are connected with your pc.
+#This script will look for devices that are connected with your pc.
   import pyvisa
   rm = pyvisa.ResourceManager()
   print(rm.list_resources())
 ```
 
-check this with the connected device in the utility menu of the device !
+Check this with the connected device in the utility menu of the device !
 
-## second step 
+## Second step 
 The second step is to check the connection, we do this with IDN command which will return the state of the scope/function generator
 this file can also be found on the [github](https://github.com/basktanios/PYVISA_SIGLENT/blob/main/check_connection)
 ```ruby
@@ -29,6 +29,6 @@ this file can also be found on the [github](https://github.com/basktanios/PYVISA
    #test IDN 
    print(device.query("*IDN?"))
 ```
-after this you can use device.write(___) to send a command to the device
+After this you can use device.write(___) to send a command to the device
 
 
