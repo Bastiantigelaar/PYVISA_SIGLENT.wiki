@@ -1,6 +1,6 @@
 Welcome to the PYVISA_SIGLENT wiki!
-this is the home page were the developed code is explained.
-here an overview the wiki. enjoy!
+This is the home page were the developed code is explained.
+Here an overview the wiki. enjoy!
 # Function generator overview
 
 1. [TABVIEW](https://github.com/basktanios/PYVISA_SIGLENT/wiki/TABVIEW)
@@ -13,7 +13,7 @@ here an overview the wiki. enjoy!
 
 # Tektronix overview
 
-## note 1:
+## Note 1:
 6. AUTOMATED-MODE is still in development 
 ## note 2:
-this wiki will get bigger when i finish the scope code for the tektonix scope
+This wiki will get bigger when i finish the scope code for the tektonix scope
