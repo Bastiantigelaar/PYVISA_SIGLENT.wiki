@@ -1,7 +1,7 @@
-# getting entered values
-this wiki explains how the get function of an entry is used, and how it is stored. 
-all these functions will be called after the check is pressed on a specific tab in the tabview widget. 
-## note 
+# Getting entered values
+This wiki explains how the get function of an entry is used, and how it is stored. 
+All these functions will be called after the check is pressed on a specific tab in the tabview widget. 
+## Note 
 - try and except is used for debugging
 - all self.____.get() values need to be converted to a float. 
 - time.sleep is needed for a delay between getting and setting the values, this can be a bit faster if you want.
