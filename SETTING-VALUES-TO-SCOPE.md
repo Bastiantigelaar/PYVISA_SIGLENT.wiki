@@ -1,9 +1,9 @@
 # SETTING VALUES TO SCOPE
 This wiki page will cover up the code that is needed to send the data to the function generator.
 ## note 
-- the delays is necessary, especially if you want to set the blok waveform. 
-- the delays are used with python time library
-- the delay can be better optimised
+- The delays is necessary, especially if you want to set the blok waveform. 
+- The delays are used with python time library
+- The delay can be better optimised
 - Try and except is used for debug and can be deleted later on in this project
 
 ## set_value_sinus
